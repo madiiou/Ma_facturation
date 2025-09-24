@@ -1,0 +1,15 @@
+
+
+class StaticTextAppFR{
+
+
+
+
+}
+
+class StaticTextAppEN{
+
+
+
+
+}

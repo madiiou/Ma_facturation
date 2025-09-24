@@ -1,0 +1,14 @@
+# Ignorer tout par défaut
+*
+
+# Ne pas ignorer le fichier .gitignore
+!.gitignore
+
+# Inclure uniquement le dossier lib
+!lib/
+!lib/**
+
+
+
+!pubspec.yaml
+!pubspec.lock
